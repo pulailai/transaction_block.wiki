@@ -1,1 +1,1 @@
-Welcome to the transaction_block wiki!
+一个简单的区块链
